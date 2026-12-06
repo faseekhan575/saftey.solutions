@@ -39,7 +39,7 @@ function Contact() {
     <>
       <SEO
         title="Contact Us | SS Safety Solutions - Safety Equipment Pakistan"
-        description="Get in touch with SS Safety Solutions for premium safety equipment inquiries. Call us at +92 334 7616779 or email info@sssafetysolutions.com. Nationwide delivery in Pakistan."
+        description="Get in touch with SS Safety Solutions for premium safety equipment inquiries. Call us at +92 336 7616779 or email info@sssafetysolutions.com. Nationwide delivery in Pakistan."
         keywords="contact SS Safety Solutions, safety equipment Pakistan, fire fighting equipment contact, PPE supplier Pakistan, safety gear inquiry"
         url={contactUrl}
         image={`${siteUrl}/contact-og.jpg`}
@@ -137,10 +137,10 @@ function Contact() {
                 >
                   <Phone className="w-12 h-12 text-red-700 mx-auto mb-4" />
                   <a
-                    href="tel:+923347616779"
+                    href="tel:+923367616779"
                     className="text-xl font-bold text-gray-800 hover:text-red-700 transition"
                   >
-                    +92 334 7616779
+                    +92 336 7616779
                   </a>
                   <p className="text-gray-600 mt-1">Call us anytime</p>
                 </motion.div>
@@ -265,7 +265,7 @@ function Contact() {
           <div className="flex flex-col sm:flex-row justify-center items-center gap-8">
             {}
             <motion.a
-              href="https://wa.me/923347616779?text=Hi%20I%20am%20Mr.%20Sufyan%20from%20S.S%20Safety%20Solutions.%20How%20can%20I%20help%20you?"
+              href="https://wa.me/923367616779?text=Hi%20I%20am%20Mr.%20Sufyan%20from%20S.S%20Safety%20Solutions.%20How%20can%20I%20help%20you?"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ scale: 1.05 }}

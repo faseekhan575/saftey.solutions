@@ -145,7 +145,7 @@ function PrivacyPolicy() {
                 </div>
                 <div className="flex items-center gap-3 bg-white p-4 rounded-xl border border-gray-200">
                   <Phone className="w-5 h-5 text-orange-600 flex-shrink-0" />
-                  <span className="text-gray-600 text-sm md:text-base font-medium">+92 334 7616779</span>
+                  <span className="text-gray-600 text-sm md:text-base font-medium">+92 336 7616779</span>
                 </div>
                 <div className="flex items-center gap-3 bg-white p-4 rounded-xl border border-gray-200">
                   <MapPin className="w-5 h-5 text-orange-600 flex-shrink-0" />

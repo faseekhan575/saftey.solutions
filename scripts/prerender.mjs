@@ -62,10 +62,10 @@ const staticPages = [
   {
     path: 'contact',
     title: 'Contact Us | SS Safety Solutions Lahore Pakistan',
-    description: 'Get in touch with SS Safety Solutions. Located at 47 Brandreth Road, Lahore. Phone: +92 334 7616779. Nationwide delivery and 24/7 client support.',
+    description: 'Get in touch with SS Safety Solutions. Located at 47 Brandreth Road, Lahore. Phone: +92 336 7616779. Nationwide delivery and 24/7 client support.',
     canonical: `${siteUrl}/contact`,
     heading: 'Contact SS Safety Solutions',
-    content: 'Address: 47 Brandreth Road, near UBL Bank, Lahore, Pakistan. Phone: +92-334-761-6779. Email: info@sssafetysolutions.com.'
+    content: 'Address: 47 Brandreth Road, near UBL Bank, Lahore, Pakistan. Phone: +92-336-761-6779. Email: info@sssafetysolutions.com.'
   },
   {
     path: 'products',
@@ -249,7 +249,7 @@ for (const [category, items] of Object.entries(productsData)) {
       },
       {
         q: `How can I buy ${product.title} or place a bulk order?`,
-        a: `You can order directly online through our website or contact our corporate support team via WhatsApp / Call at +92 334 7616779 for bulk institutional pricing.`
+        a: `You can order directly online through our website or contact our corporate support team via WhatsApp / Call at +92 336 7616779 for bulk institutional pricing.`
       },
       {
         q: `What quality certifications apply to this equipment?`,

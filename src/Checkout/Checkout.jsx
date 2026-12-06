@@ -117,7 +117,7 @@ function Checkout() {
     message += `Payment Method: ${paymentMethod === "cod" ? "Cash on Delivery" : "Card"}%0A`;
     message += "Thank you! Please confirm the order.";
 
-    const whatsappNumber = "923347616779";
+    const whatsappNumber = "923367616779";
     window.open(`https://wa.me/${whatsappNumber}?text=${message}`, "_blank");
   };
 
@@ -199,17 +199,17 @@ function Checkout() {
               S.S Safety Solution
             </p>
             <a
-              href="tel:+923347616779"
+              href="tel:+923367616779"
               className="inline-flex items-center gap-2 text-orange-600 hover:text-orange-800 font-semibold text-lg transition"
             >
               <Phone size={20} />
-              +92 334 7616779
+              +92 336 7616779
             </a>
           </div>
 
           {}
           <a
-            href={`https://wa.me/923347616779?text=Hi%20I%20am%20${encodeURIComponent(
+            href={`https://wa.me/923367616779?text=Hi%20I%20am%20${encodeURIComponent(
               formData.name
             )}%2C%20I%20just%20placed%20an%20order%20on%20S.S%20Safety%20Solution%20website.%20Please%20provide%20the%20best%20quotation.`}
             target="_blank"

@@ -211,11 +211,11 @@ function ReturnPolicy() {
                   <span className="text-gray-700 font-semibold text-sm sm:text-base">info@sssafetysolutions.com</span>
                 </a>
                 <a
-                  href="tel:+923347616779"
+                  href="tel:+923367616779"
                   className="flex items-center gap-3 bg-white hover:bg-gray-50 px-6 py-4 rounded-xl border border-gray-200 hover:border-orange-500/20 transition-all duration-300 flex-1"
                 >
                   <Phone className="w-5 h-5 text-orange-600" />
-                  <span className="text-gray-700 font-semibold text-sm sm:text-base">+92 334 7616779</span>
+                  <span className="text-gray-700 font-semibold text-sm sm:text-base">+92 336 7616779</span>
                 </a>
               </div>
             </motion.div>

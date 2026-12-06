@@ -432,7 +432,7 @@ const found = productsData[category]?.find(
     },
     {
       q: `How can I place an order or get a bulk quotation?`,
-      a: `You can order directly online using the Add to Cart button, or contact our sales and corporate support team via WhatsApp or phone call at +92 334 7616779 for bulk institutional pricing and fast dispatch.`
+      a: `You can order directly online using the Add to Cart button, or contact our sales and corporate support team via WhatsApp or phone call at +92 336 7616779 for bulk institutional pricing and fast dispatch.`
     },
     {
       q: `What quality standards and safety certifications apply?`,
@@ -675,7 +675,7 @@ const found = productsData[category]?.find(
                 <motion.a
                   whileTap={{ scale: 0.97 }}
                   whileHover={{ scale: 1.02 }}
-                  href="https://wa.me/923347616779?text=Hi%20I%20am%20Mr.%20Sufyan%20from%20S.S%20Safety%20Solutions.%20How%20can%20I%20help%20you?"
+                  href="https://wa.me/923367616779?text=Hi%20I%20am%20Mr.%20Sufyan%20from%20S.S%20Safety%20Solutions.%20How%20can%20I%20help%20you?"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="relative overflow-hidden group bg-linear-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white font-bold text-base py-4 rounded-2xl shadow-lg shadow-green-200 transition-all duration-200 flex items-center justify-center gap-2.5"

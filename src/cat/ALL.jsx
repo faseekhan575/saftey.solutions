@@ -4915,7 +4915,7 @@ export const productsData = {
     title: 'Fire Alarm System CP100 – 4 Zone Conventional FACP Fire Alarm Control Panel',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://images.sssafetysolutions.pk/images/external/33423d05129d-aw-cfp2166-2c.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/33623d05129d-aw-cfp2166-2c.jpg',
     desc: 'CP100 4-Zone Conventional FACP is a compact and affordable fire panel.\n' +
           '4 detection zones with clear LED zone status indicators.\n' +
           'Integrated sounder circuits with adjustable tones.\n' +
@@ -5850,7 +5850,7 @@ export const productsData = {
     title: 'Chemical Disposable Dress',
     price: 'Contact for Price',
     originalPrice: null,
-    image: 'https://images.sssafetysolutions.pk/images/external/334f39167c23-2025062674074.jpg',
+    image: 'https://images.sssafetysolutions.pk/images/external/336f39167c23-2025062674074.jpg',
     desc: 'Chemical Disposable Dress offers single-use protection against hazardous liquids and splashes.\n' +
           'Lightweight microporous or laminated fabric blocks chemicals and particulates.\n' +
           'Elastic cuffs, hood, and boot covers for full-body coverage.\n' +
