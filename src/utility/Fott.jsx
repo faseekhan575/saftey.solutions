@@ -147,7 +147,7 @@ function Fotter() {
                 <div className="p-3 bg-red-600/10 rounded-xl">
                   <Mail className="w-6 h-6 text-red-600" />
                 </div>
-                <span className="text-gray-300 text-lg">info@sssafetysolutions.com</span>
+                <span className="text-gray-300 text-lg">sufyanali597@gmail.com</span>
               </div>
               <div className="flex items-center gap-4">
                 <div className="p-3 bg-red-600/10 rounded-xl">

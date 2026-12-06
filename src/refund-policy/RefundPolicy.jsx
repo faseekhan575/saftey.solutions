@@ -31,7 +31,7 @@ function RefundPolicy() {
     {
       icon: FileText,
       title: "4. Late or Missing Refunds",
-      content: "If you haven't received your refund yet, first check your bank account statement again. Then contact your bank or credit card company, as it may take some time before your refund is officially posted. If you've done all of this and still have not received your refund, please contact us at info@sssafetysolutions.com."
+      content: "If you haven't received your refund yet, first check your bank account statement again. Then contact your bank or credit card company, as it may take some time before your refund is officially posted. If you've done all of this and still have not received your refund, please contact us at sufyanali597@gmail.com."
     },
     {
       icon: CheckCircle2,
@@ -128,11 +128,11 @@ function RefundPolicy() {
               </p>
               <div className="flex flex-col sm:flex-row gap-6">
                 <a
-                  href="mailto:info@sssafetysolutions.com"
+                  href="mailto:sufyanali597@gmail.com"
                   className="flex items-center gap-3 bg-white hover:bg-gray-50 px-6 py-4 rounded-xl border border-gray-200 hover:border-orange-500/20 transition-all duration-300 flex-1"
                 >
                   <Mail className="w-5 h-5 text-orange-600" />
-                  <span className="text-gray-700 font-semibold text-sm sm:text-base">info@sssafetysolutions.com</span>
+                  <span className="text-gray-700 font-semibold text-sm sm:text-base">sufyanali597@gmail.com</span>
                 </a>
                 <a
                   href="tel:+923367616779"

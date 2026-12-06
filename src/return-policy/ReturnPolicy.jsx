@@ -16,7 +16,7 @@ function ReturnPolicy() {
     {
       icon: Mail,
       title: "Step 1: Contact Support",
-      description: "Email our returns department at info@sssafetysolutions.com within 7 days of delivery with your order number and photos/details of the items you wish to return."
+      description: "Email our returns department at sufyanali597@gmail.com within 7 days of delivery with your order number and photos/details of the items you wish to return."
     },
     {
       icon: Truck,
@@ -204,11 +204,11 @@ function ReturnPolicy() {
               </p>
               <div className="flex flex-col sm:flex-row gap-6">
                 <a
-                  href="mailto:info@sssafetysolutions.com"
+                  href="mailto:sufyanali597@gmail.com"
                   className="flex items-center gap-3 bg-white hover:bg-gray-50 px-6 py-4 rounded-xl border border-gray-200 hover:border-orange-500/20 transition-all duration-300 flex-1"
                 >
                   <Mail className="w-5 h-5 text-orange-600" />
-                  <span className="text-gray-700 font-semibold text-sm sm:text-base">info@sssafetysolutions.com</span>
+                  <span className="text-gray-700 font-semibold text-sm sm:text-base">sufyanali597@gmail.com</span>
                 </a>
                 <a
                   href="tel:+923367616779"

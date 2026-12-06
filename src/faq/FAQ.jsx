@@ -58,7 +58,7 @@ function FAQ() {
     {
       category: "returns",
       question: "How do I claim a product warranty?",
-      answer: "If a product carries a manufacturer warranty and experiences a defect under normal use, contact our support team at info@sssafetysolutions.com with your invoice. We will inspect the item and offer repair, replacement, or store credit accordingly."
+      answer: "If a product carries a manufacturer warranty and experiences a defect under normal use, contact our support team at sufyanali597@gmail.com with your invoice. We will inspect the item and offer repair, replacement, or store credit accordingly."
     }
   ];
 

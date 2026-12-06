@@ -39,7 +39,7 @@ function Contact() {
     <>
       <SEO
         title="Contact Us | SS Safety Solutions - Safety Equipment Pakistan"
-        description="Get in touch with SS Safety Solutions for premium safety equipment inquiries. Call us at +92 336 7616779 or email info@sssafetysolutions.com. Nationwide delivery in Pakistan."
+        description="Get in touch with SS Safety Solutions for premium safety equipment inquiries. Call us at +92 336 7616779 or email sufyanali597@gmail.com. Nationwide delivery in Pakistan."
         keywords="contact SS Safety Solutions, safety equipment Pakistan, fire fighting equipment contact, PPE supplier Pakistan, safety gear inquiry"
         url={contactUrl}
         image={`${siteUrl}/contact-og.jpg`}

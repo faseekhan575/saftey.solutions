@@ -65,7 +65,7 @@ const staticPages = [
     description: 'Get in touch with SS Safety Solutions. Located at 47 Brandreth Road, Lahore. Phone: +92 336 7616779. Nationwide delivery and 24/7 client support.',
     canonical: `${siteUrl}/contact`,
     heading: 'Contact SS Safety Solutions',
-    content: 'Address: 47 Brandreth Road, near UBL Bank, Lahore, Pakistan. Phone: +92-336-761-6779. Email: info@sssafetysolutions.com.'
+    content: 'Address: 47 Brandreth Road, near UBL Bank, Lahore, Pakistan. Phone: +92-336-761-6779. Email: sufyanali597@gmail.com.'
   },
   {
     path: 'products',
